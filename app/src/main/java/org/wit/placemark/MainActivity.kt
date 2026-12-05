@@ -54,6 +54,9 @@ class MainActivity : ComponentActivity() {
         val addMarkButton =
             findViewById<Button>(R.id.addMarkButton)
 
+        val viewMapButton =
+            findViewById<Button>(R.id.viewMapButton)
+
         viewMarksButton.setOnClickListener {
             startActivity(
                 Intent(this, MarkListActivity::class.java)
@@ -63,6 +66,12 @@ class MainActivity : ComponentActivity() {
         addMarkButton.setOnClickListener {
             startActivity(
                 Intent(this, AddEditActivity::class.java)
+            )
+        }
+
+        viewMapButton.setOnClickListener {
+            startActivity(
+                Intent(this, MapListActivity::class.java)
             )
         }
     }

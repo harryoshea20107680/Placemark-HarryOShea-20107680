@@ -44,6 +44,11 @@
             android:name=".MapPickerActivity"
             android:exported="false" />
 
+        <!-- Map list screen -->
+        <activity
+            android:name=".MapListActivity"
+            android:exported="false" />
+
     </application>
 
 </manifest>
